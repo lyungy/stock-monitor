@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 行情表格样式 */
+.row-up {
+  background-color: #fff1f0 !important;
+}
+
+.row-down {
+  background-color: #f6ffed !important;
+}
+
+.row-up:hover > td {
+  background-color: #ffccc7 !important;
+}
+
+.row-down:hover > td {
+  background-color: #d9f7be !important;
+}
+
+/* 涨跌颜色 */
+.price-up {
+  color: #f5222d;
+}
+
+.price-down {
+  color: #52c41a;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 卡片标题 */
+.ant-card-head-title {
+  font-weight: 600;
+}
+
+/* 表格紧凑 */
+.ant-table-small .ant-table-cell {
+  padding: 4px 8px;
+}

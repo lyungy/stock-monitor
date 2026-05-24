@@ -1,0 +1,39 @@
+# Binaries
+bin/
+server
+*.exe
+
+# SQLite 数据库
+*.db
+*.db-wal
+*.db-shm
+
+# Data directory
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+node_modules/
+
+# Build output
+web/dist/
+*.test
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

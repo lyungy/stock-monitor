@@ -1,0 +1,16 @@
+items:
+  - code: "600519"
+    name: "贵州茅台"
+    alerts: ["price_change", "volume_surge", "ma_cross"]
+
+  - code: "000858"
+    name: "五粮液"
+    alerts: ["price_change", "volume_surge"]
+
+  - code: "002415"
+    name: "海康威视"
+    alerts: ["price_change", "macd"]
+
+  - code: "300750"
+    name: "宁德时代"
+    alerts: ["price_change", "volume_surge", "ma_cross"]

@@ -1,0 +1,38 @@
+server:
+  port: 8080
+  mode: debug
+
+data:
+  provider: eastmoney
+  interval: 3      # 轮询间隔（秒）
+  batch_size: 50   # 批量查询大小
+  cleanup_days: 7  # 数据保留天数，0=不清理
+
+alert:
+  price_change:
+    enabled: true
+    threshold: 5.0  # 涨跌幅超5%
+  volume_surge:
+    enabled: true
+    ratio: 2.0      # 量比超2倍
+  ma_cross:
+    enabled: true
+    fast: 5
+    slow: 20
+  macd:
+    enabled: true
+    fast: 12
+    slow: 26
+    signal: 9
+  kdj_cross:
+    enabled: true
+    period: 9
+  rsi:
+    enabled: true
+    period: 14
+    overbuy: 70
+    oversell: 30
+  boll_break:
+    enabled: true
+    period: 20
+    std_dev: 2
